@@ -1,0 +1,35 @@
+name: Expressive Profile
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - profile.json
+      - .profile/icons.json
+      - .github/workflows/expressive-profile.yml
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: metawka/expressive-profile@v1
+        with:
+          token: ${{ secrets.PROFILE_TOKEN || github.token }}
+      - name: Keep snake and screenshots
+        run: |
+          if ! grep -q "snake.svg" README.md; then
+            printf '\n![Snake animation](https://raw.githubusercontent.com/ikhwan-satrio/ikhwan-satrio/output/snake.svg)\n' >> README.md
+          fi
+          if ! grep -q "assets/ricing.png" README.md; then
+            printf '\n![NixOS ricing](assets/ricing.png)\n\n![NixOS ricing](assets/ricing2.png)\n' >> README.md
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || (git commit -m "Keep snake and screenshots" && git push)
