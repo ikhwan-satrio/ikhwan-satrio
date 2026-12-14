@@ -1,5 +1,5 @@
 {
- "key": "b03ae9c0",
+ "key": "eb18b98a",
  "stars": 16,
  "contributions": 679,
  "repos": 84,
@@ -7,7 +7,7 @@
  "languages": [
   [
    "TypeScript",
-   1789831
+   1792999
   ],
   [
    "Svelte",
@@ -15,11 +15,11 @@
   ],
   [
    "Vue",
-   758381
+   759812
   ],
   [
    "Rust",
-   567656
+   568446
   ],
   [
    "JavaScript",
@@ -113,9 +113,13 @@
    {
     "c": 6,
     "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
     "today": true
    },
-   null,
    null,
    null,
    null,
