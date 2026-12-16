@@ -1,13 +1,13 @@
 {
- "key": "7f63c268",
+ "key": "45c302d0",
  "stars": 16,
- "contributions": 685,
+ "contributions": 686,
  "repos": 84,
  "followers": 4,
  "languages": [
   [
    "TypeScript",
-   1793016
+   1792797
   ],
   [
    "Svelte",
@@ -15,7 +15,7 @@
   ],
   [
    "Vue",
-   761239
+   765235
   ],
   [
    "Rust",
@@ -23,7 +23,7 @@
   ],
   [
    "JavaScript",
-   434929
+   434916
   ],
   [
    "Go",
@@ -123,16 +123,20 @@
    {
     "c": 6,
     "day": 15,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 16,
     "today": true
    },
-   null,
    null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 18
  },
  "pins": [
