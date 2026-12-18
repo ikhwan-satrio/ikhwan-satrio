@@ -7,9 +7,3 @@
 <a href="https://metawka.github.io/expressive-profile/?from=ikhwan-satrio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
 
 </div>
-
-![Snake animation](https://raw.githubusercontent.com/ikhwan-satrio/ikhwan-satrio/output/snake.svg)
-
-![NixOS ricing](assets/ricing.png)
-
-![NixOS ricing](assets/ricing2.png)

@@ -1,17 +1,17 @@
 {
- "key": "6ac0dbd4",
+ "key": "dc745254",
  "stars": 16,
- "contributions": 691,
- "repos": 84,
+ "contributions": 693,
+ "repos": 74,
  "followers": 4,
  "languages": [
   [
    "TypeScript",
-   1795367
+   1417802
   ],
   [
    "Svelte",
-   1216548
+   1182779
   ],
   [
    "Vue",
@@ -22,16 +22,16 @@
    569336
   ],
   [
-   "JavaScript",
-   434916
-  ],
-  [
    "Go",
    252563
   ],
   [
    "Lua",
    191206
+  ],
+  [
+   "CSS",
+   144826
   ]
  ],
  "days": [
@@ -133,14 +133,18 @@
    {
     "c": 5,
     "day": 17,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 18,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 3,
+  "current": 4,
   "longest": 18
  },
  "pins": [
@@ -174,7 +178,7 @@
   {
    "name": "backend-go",
    "url": "https://github.com/ikhwan-satrio/backend-go",
-   "text": "backend architecture",
+   "text": "Go backend starter with chi, GORM/Postgres, GitHub OAuth, and session auth. Includes an Inertia.js + React frontend built with Vite.",
    "fork": false,
    "stars": 0,
    "language": "Go",
@@ -203,7 +207,7 @@
   {
    "name": "dotfiles",
    "url": "https://github.com/ikhwan-satrio/dotfiles",
-   "text": "",
+   "text": "Personal NixOS flake configuration for multiple hosts, including Hyprland, home-manager, and a CachyOS kernel setup.",
    "fork": false,
    "stars": 10,
    "language": "Nix",
@@ -221,7 +225,7 @@
   {
    "name": "hyprland-lua",
    "url": "https://github.com/ikhwan-satrio/hyprland-lua",
-   "text": "",
+   "text": "Hyprland window manager configuration written in Lua.",
    "fork": false,
    "stars": 2,
    "language": "Lua",
@@ -248,7 +252,7 @@
   {
    "name": "hand-robot-source-code-",
    "url": "https://github.com/ikhwan-satrio/hand-robot-source-code-",
-   "text": "",
+   "text": "Firmware for a robotic hand project using an Arduino Uno for sensors and an ESP32 for actuators (3 stepper motors, 1 servo).",
    "fork": false,
    "stars": 0,
    "language": "C++",
@@ -266,7 +270,7 @@
   {
    "name": "backend-go",
    "url": "https://github.com/ikhwan-satrio/backend-go",
-   "text": "backend architecture",
+   "text": "Go backend starter with chi, GORM/Postgres, GitHub OAuth, and session auth. Includes an Inertia.js + React frontend built with Vite.",
    "fork": false,
    "stars": 0,
    "language": "Go",
@@ -275,7 +279,7 @@
   {
    "name": "gallerywan",
    "url": "https://github.com/ikhwan-satrio/gallerywan",
-   "text": "",
+   "text": "Photo gallery web app for browsing and organizing image collections. Built with Nuxt.",
    "fork": false,
    "stars": 0,
    "language": "Vue",
@@ -284,7 +288,7 @@
   {
    "name": "astronvim-config",
    "url": "https://github.com/ikhwan-satrio/astronvim-config",
-   "text": "",
+   "text": "Personal AstroNvim configuration for Neovim.",
    "fork": false,
    "stars": 0,
    "language": "Lua",
@@ -302,7 +306,7 @@
   {
    "name": "podman-desk",
    "url": "https://github.com/ikhwan-satrio/podman-desk",
-   "text": "",
+   "text": "Desktop application for managing Podman containers, images, and pods. Built with Tauri and Vue.",
    "fork": false,
    "stars": 0,
    "language": "Vue",
@@ -311,7 +315,7 @@
   {
    "name": "cloudwan",
    "url": "https://github.com/ikhwan-satrio/cloudwan",
-   "text": "",
+   "text": "Web app for uploading, storing, and sharing files through a simple browser interface. Built with SvelteKit.",
    "fork": false,
    "stars": 0,
    "language": "Svelte",
@@ -320,7 +324,7 @@
   {
    "name": "spaceship-game-odin",
    "url": "https://github.com/ikhwan-satrio/spaceship-game-odin",
-   "text": "",
+   "text": "Small spaceship game experiment written in Odin.",
    "fork": false,
    "stars": 0,
    "language": "Odin",
@@ -329,7 +333,7 @@
   {
    "name": "auth-jwt-with-rocket",
    "url": "https://github.com/ikhwan-satrio/auth-jwt-with-rocket",
-   "text": "",
+   "text": "Example Rust project demonstrating JWT authentication using the Rocket web framework.",
    "fork": false,
    "stars": 0,
    "language": "Rust",
@@ -338,7 +342,7 @@
   {
    "name": "surprise-web",
    "url": "https://github.com/ikhwan-satrio/surprise-web",
-   "text": "",
+   "text": "Small surprise web page made as a personal gift. Built with Svelte.",
    "fork": false,
    "stars": 0,
    "language": "Svelte",
@@ -356,7 +360,7 @@
   {
    "name": "myuanggwe-mobile-tailwindcss",
    "url": "https://github.com/ikhwan-satrio/myuanggwe-mobile-tailwindcss",
-   "text": "",
+   "text": "Mobile finance tracker app experiment for MyUangGwe using Expo and NativeWind.",
    "fork": false,
    "stars": 0,
    "language": "TypeScript",
@@ -365,7 +369,7 @@
   {
    "name": "wezterm-config",
    "url": "https://github.com/ikhwan-satrio/wezterm-config",
-   "text": "",
+   "text": "Personal WezTerm terminal configuration in Lua.",
    "fork": false,
    "stars": 0,
    "language": "Lua",
@@ -374,7 +378,7 @@
   {
    "name": "gibterm",
    "url": "https://github.com/ikhwan-satrio/gibterm",
-   "text": "",
+   "text": "Desktop terminal emulator with multiple tabs, PTY support, and a built-in file explorer. Built with Tauri v2 and SvelteKit.",
    "fork": false,
    "stars": 0,
    "language": "Rust",
@@ -383,7 +387,7 @@
   {
    "name": "owodb-js-sdk",
    "url": "https://github.com/ikhwan-satrio/owodb-js-sdk",
-   "text": "",
+   "text": "JavaScript/TypeScript client SDK for working with the owoDB API from Node.js or browser apps.",
    "fork": false,
    "stars": 0,
    "language": "TypeScript",
@@ -392,7 +396,7 @@
   {
    "name": "owodb",
    "url": "https://github.com/ikhwan-satrio/owodb",
-   "text": "",
+   "text": "Backend-as-a-Service in a single Go binary with embedded SQLite, a REST API, admin panel, and file storage.",
    "fork": false,
    "stars": 0,
    "language": "Go",
@@ -401,7 +405,7 @@
   {
    "name": "chatapp-nuxt-pocketbase",
    "url": "https://github.com/ikhwan-satrio/chatapp-nuxt-pocketbase",
-   "text": "",
+   "text": "Chat app prototype built with Nuxt and PocketBase.",
    "fork": false,
    "stars": 0,
    "language": "Vue",
@@ -410,7 +414,7 @@
   {
    "name": "myuanggwe-mobile",
    "url": "https://github.com/ikhwan-satrio/myuanggwe-mobile",
-   "text": "",
+   "text": "Mobile app for tracking personal income and expenses as part of the MyUangGwe project. Built with Expo and React Native.",
    "fork": false,
    "stars": 0,
    "language": "TypeScript",
@@ -419,7 +423,7 @@
   {
    "name": "chatapp-laravel",
    "url": "https://github.com/ikhwan-satrio/chatapp-laravel",
-   "text": "",
+   "text": "Chat app experiment with a Laravel backend and a Svelte frontend.",
    "fork": false,
    "stars": 0,
    "language": "Svelte",
@@ -428,7 +432,7 @@
   {
    "name": "fuzzy-rust",
    "url": "https://github.com/ikhwan-satrio/fuzzy-rust",
-   "text": "",
+   "text": "Fuzzy finder experiment written in Rust.",
    "fork": false,
    "stars": 0,
    "language": "Rust",
@@ -437,7 +441,7 @@
   {
    "name": "fuzzy-zig",
    "url": "https://github.com/ikhwan-satrio/fuzzy-zig",
-   "text": "",
+   "text": "Fuzzy finder experiment written in Zig.",
    "fork": false,
    "stars": 0,
    "language": "Zig",
@@ -455,7 +459,7 @@
   {
    "name": "birthday-gift",
    "url": "https://github.com/ikhwan-satrio/birthday-gift",
-   "text": "",
+   "text": "Small birthday greeting web page made as a personal gift. Built with Vue.",
    "fork": false,
    "stars": 0,
    "language": "Vue",
@@ -491,7 +495,7 @@
   {
    "name": "auth-jwt-with-springboot",
    "url": "https://github.com/ikhwan-satrio/auth-jwt-with-springboot",
-   "text": "",
+   "text": "Example Java project demonstrating JWT authentication with Spring Boot.",
    "fork": false,
    "stars": 0,
    "language": "Java",
@@ -500,7 +504,7 @@
   {
    "name": "auth-jwt-with-golang",
    "url": "https://github.com/ikhwan-satrio/auth-jwt-with-golang",
-   "text": "",
+   "text": "Example Go project demonstrating JWT authentication with a simple API.",
    "fork": false,
    "stars": 0,
    "language": "Go",
@@ -509,7 +513,7 @@
   {
    "name": "main-neovim",
    "url": "https://github.com/ikhwan-satrio/main-neovim",
-   "text": "",
+   "text": "Personal Neovim configuration in Lua.",
    "fork": false,
    "stars": 0,
    "language": "Lua",
@@ -518,7 +522,7 @@
   {
    "name": "valentine-gift",
    "url": "https://github.com/ikhwan-satrio/valentine-gift",
-   "text": "",
+   "text": "Small Valentine greeting web page made as a personal gift. Built with Svelte.",
    "fork": false,
    "stars": 0,
    "language": "Svelte",
@@ -527,7 +531,7 @@
   {
    "name": "obsidian-vault",
    "url": "https://github.com/ikhwan-satrio/obsidian-vault",
-   "text": "",
+   "text": "Personal notes and knowledge base written in Markdown and stored as an Obsidian vault.",
    "fork": false,
    "stars": 0,
    "language": null,
@@ -545,7 +549,7 @@
   {
    "name": "todos-next-elysia",
    "url": "https://github.com/ikhwan-satrio/todos-next-elysia",
-   "text": "",
+   "text": "Todo web app with a Next.js frontend and an Elysia backend.",
    "fork": false,
    "stars": 0,
    "language": "TypeScript",
@@ -554,7 +558,7 @@
   {
    "name": "deno_telegrambot",
    "url": "https://github.com/ikhwan-satrio/deno_telegrambot",
-   "text": "",
+   "text": "Telegram bot built with Deno and grammY for command handling and TikTok media downloads.",
    "fork": false,
    "stars": 0,
    "language": "TypeScript",
@@ -563,7 +567,7 @@
   {
    "name": "niri-dotsfile",
    "url": "https://github.com/ikhwan-satrio/niri-dotsfile",
-   "text": "",
+   "text": "Dotfiles for a Niri Wayland desktop setup.",
    "fork": false,
    "stars": 0,
    "language": null,
@@ -572,7 +576,7 @@
   {
    "name": "baileys-ts-bot",
    "url": "https://github.com/ikhwan-satrio/baileys-ts-bot",
-   "text": "",
+   "text": "WhatsApp bot built with TypeScript using the Baileys library.",
    "fork": false,
    "stars": 0,
    "language": "TypeScript",
@@ -581,7 +585,7 @@
   {
    "name": "calculator",
    "url": "https://github.com/ikhwan-satrio/calculator",
-   "text": "",
+   "text": "Simple calculator web app built with Svelte.",
    "fork": false,
    "stars": 0,
    "language": "Svelte",
@@ -590,7 +594,7 @@
   {
    "name": "quran-sveltekit",
    "url": "https://github.com/ikhwan-satrio/quran-sveltekit",
-   "text": "",
+   "text": "Quran reading web app built with SvelteKit.",
    "fork": false,
    "stars": 0,
    "language": "Svelte",
@@ -608,34 +612,16 @@
   {
    "name": "habit-tracker",
    "url": "https://github.com/ikhwan-satrio/habit-tracker",
-   "text": "",
+   "text": "Web app for tracking daily habits. Built with Svelte.",
    "fork": false,
    "stars": 0,
    "language": "Svelte",
    "topics": []
   },
   {
-   "name": "portofolio-5-nextjs",
-   "url": "https://github.com/ikhwan-satrio/portofolio-5-nextjs",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "TypeScript",
-   "topics": []
-  },
-  {
    "name": "web-kelas",
    "url": "https://github.com/ikhwan-satrio/web-kelas",
    "text": "web kelas 8.10 buatan gwe(ikhwan satrio wicaksono)",
-   "fork": false,
-   "stars": 0,
-   "language": "TypeScript",
-   "topics": []
-  },
-  {
-   "name": "portofolio-6-qwik",
-   "url": "https://github.com/ikhwan-satrio/portofolio-6-qwik",
-   "text": "",
    "fork": false,
    "stars": 0,
    "language": "TypeScript",
@@ -653,7 +639,7 @@
   {
    "name": "svelteauth",
    "url": "https://github.com/ikhwan-satrio/svelteauth",
-   "text": "",
+   "text": "SvelteKit authentication experiment project.",
    "fork": false,
    "stars": 0,
    "language": "Svelte",
@@ -662,7 +648,7 @@
   {
    "name": "tui-starter",
    "url": "https://github.com/ikhwan-satrio/tui-starter",
-   "text": "",
+   "text": "Starter template for building terminal UI apps in Rust.",
    "fork": false,
    "stars": 0,
    "language": "Rust",
@@ -671,7 +657,7 @@
   {
    "name": "rust-tui",
    "url": "https://github.com/ikhwan-satrio/rust-tui",
-   "text": "",
+   "text": "Terminal UI experiment written in Rust.",
    "fork": false,
    "stars": 0,
    "language": "Rust",
@@ -680,7 +666,7 @@
   {
    "name": "adonis_kasir",
    "url": "https://github.com/ikhwan-satrio/adonis_kasir",
-   "text": "",
+   "text": "Point-of-sale web app for handling basic cashier workflows and transactions. Built with AdonisJS.",
    "fork": false,
    "stars": 0,
    "language": "TypeScript",
@@ -689,7 +675,7 @@
   {
    "name": "linux_vantage",
    "url": "https://github.com/ikhwan-satrio/linux_vantage",
-   "text": "",
+   "text": "Linux desktop utility for managing Lenovo laptop settings, inspired by Lenovo Vantage. Built with Tauri and SvelteKit.",
    "fork": false,
    "stars": 0,
    "language": "Svelte",
@@ -698,34 +684,16 @@
   {
    "name": "taury-galery",
    "url": "https://github.com/ikhwan-satrio/taury-galery",
-   "text": "",
+   "text": "Desktop image gallery app for browsing local photos in a lightweight native window. Built with Tauri and SvelteKit.",
    "fork": false,
    "stars": 0,
    "language": "Svelte",
    "topics": []
   },
   {
-   "name": "portofolio-7-astro",
-   "url": "https://github.com/ikhwan-satrio/portofolio-7-astro",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "TypeScript",
-   "topics": []
-  },
-  {
-   "name": "portofolio-8-solidstart",
-   "url": "https://github.com/ikhwan-satrio/portofolio-8-solidstart",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "TypeScript",
-   "topics": []
-  },
-  {
    "name": "quran-digital",
    "url": "https://github.com/ikhwan-satrio/quran-digital",
-   "text": "",
+   "text": "Quran reading web app built with Next.js.",
    "fork": false,
    "stars": 0,
    "language": "TypeScript",
@@ -734,43 +702,25 @@
   {
    "name": "api_golang",
    "url": "https://github.com/ikhwan-satrio/api_golang",
-   "text": "",
+   "text": "Small REST API project written in Go for practicing backend endpoints and data handling.",
    "fork": false,
    "stars": 0,
    "language": "Go",
    "topics": []
   },
   {
-   "name": "web-kelas8",
-   "url": "https://github.com/ikhwan-satrio/web-kelas8",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "JavaScript",
-   "topics": []
-  },
-  {
    "name": "neovim_config",
    "url": "https://github.com/ikhwan-satrio/neovim_config",
-   "text": "",
+   "text": "Older personal Neovim configuration in Lua.",
    "fork": false,
    "stars": 0,
    "language": "Lua",
    "topics": []
   },
   {
-   "name": "portofolio-1-astro",
-   "url": "https://github.com/ikhwan-satrio/portofolio-1-astro",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "TypeScript",
-   "topics": []
-  },
-  {
    "name": "golang_todocli",
    "url": "https://github.com/ikhwan-satrio/golang_todocli",
-   "text": "",
+   "text": "Command-line todo app written in Go.",
    "fork": false,
    "stars": 0,
    "language": "Go",
@@ -788,7 +738,7 @@
   {
    "name": "astro_betterauth_drizzle",
    "url": "https://github.com/ikhwan-satrio/astro_betterauth_drizzle",
-   "text": "",
+   "text": "Example Astro app with Better Auth and Drizzle ORM for authentication experiments.",
    "fork": false,
    "stars": 0,
    "language": "TypeScript",
@@ -797,7 +747,7 @@
   {
    "name": "todo-cli-golang",
    "url": "https://github.com/ikhwan-satrio/todo-cli-golang",
-   "text": "",
+   "text": "Command-line todo app written in Go.",
    "fork": false,
    "stars": 0,
    "language": "Go",
@@ -806,7 +756,7 @@
   {
    "name": "next_betterauth_example",
    "url": "https://github.com/ikhwan-satrio/next_betterauth_example",
-   "text": "",
+   "text": "Next.js example project demonstrating authentication with Better Auth.",
    "fork": false,
    "stars": 0,
    "language": "TypeScript",
@@ -824,7 +774,7 @@
   {
    "name": "next_webhook",
    "url": "https://github.com/ikhwan-satrio/next_webhook",
-   "text": "",
+   "text": "Next.js project for testing and handling webhook requests.",
    "fork": false,
    "stars": 0,
    "language": "TypeScript",
@@ -833,25 +783,16 @@
   {
    "name": "baileys_bot",
    "url": "https://github.com/ikhwan-satrio/baileys_bot",
-   "text": "",
+   "text": "WhatsApp bot experiment built with Node.js and the Baileys library.",
    "fork": false,
    "stars": 0,
    "language": "TypeScript",
    "topics": []
   },
   {
-   "name": "portofolio-9-sveltekit",
-   "url": "https://github.com/ikhwan-satrio/portofolio-9-sveltekit",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "Svelte",
-   "topics": []
-  },
-  {
    "name": "node-ts",
    "url": "https://github.com/ikhwan-satrio/node-ts",
-   "text": "",
+   "text": "Minimal Node.js + TypeScript starter project.",
    "fork": false,
    "stars": 0,
    "language": "TypeScript",
@@ -860,7 +801,7 @@
   {
    "name": "telegram_tiktok_installer",
    "url": "https://github.com/ikhwan-satrio/telegram_tiktok_installer",
-   "text": "",
+   "text": "Telegram bot for downloading TikTok videos from shared links. Written in Python.",
    "fork": false,
    "stars": 0,
    "language": "Python",
@@ -869,7 +810,7 @@
   {
    "name": "chat-app",
    "url": "https://github.com/ikhwan-satrio/chat-app",
-   "text": "",
+   "text": "Simple real-time chat web app built with SvelteKit.",
    "fork": false,
    "stars": 0,
    "language": "Svelte",
@@ -878,7 +819,7 @@
   {
    "name": "image-galery",
    "url": "https://github.com/ikhwan-satrio/image-galery",
-   "text": "",
+   "text": "Image gallery web app with uploads backed by Supabase. Built with SvelteKit.",
    "fork": false,
    "stars": 0,
    "language": "Svelte",
@@ -887,7 +828,7 @@
   {
    "name": "python-chatbot",
    "url": "https://github.com/ikhwan-satrio/python-chatbot",
-   "text": "",
+   "text": "Simple chatbot project written in Python for experimenting with basic conversation logic.",
    "fork": false,
    "stars": 0,
    "language": "Python",
@@ -896,7 +837,7 @@
   {
    "name": "todo-app",
    "url": "https://github.com/ikhwan-satrio/todo-app",
-   "text": "",
+   "text": "Simple todo web app built with Svelte.",
    "fork": false,
    "stars": 0,
    "language": "Svelte",
@@ -905,7 +846,7 @@
   {
    "name": "news-app",
    "url": "https://github.com/ikhwan-satrio/news-app",
-   "text": "",
+   "text": "News reading web app built with Astro and Svelte.",
    "fork": false,
    "stars": 0,
    "language": "Astro",
@@ -914,37 +855,10 @@
   {
    "name": "next-hono-demoapp",
    "url": "https://github.com/ikhwan-satrio/next-hono-demoapp",
-   "text": "",
+   "text": "Demo full-stack app combining Next.js with a Hono API.",
    "fork": false,
    "stars": 0,
    "language": "TypeScript",
-   "topics": []
-  },
-  {
-   "name": "portofolio-2-nextjs",
-   "url": "https://github.com/ikhwan-satrio/portofolio-2-nextjs",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "TypeScript",
-   "topics": []
-  },
-  {
-   "name": "portofolio-4-nextjs",
-   "url": "https://github.com/ikhwan-satrio/portofolio-4-nextjs",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "TypeScript",
-   "topics": []
-  },
-  {
-   "name": "kelas-810",
-   "url": "https://github.com/ikhwan-satrio/kelas-810",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "Svelte",
    "topics": []
   },
   {
