@@ -1,5 +1,5 @@
 {
- "key": "68d2c859",
+ "key": "ce5ab403",
  "stars": 16,
  "contributions": 694,
  "repos": 74,
@@ -35,43 +35,6 @@
   ]
  ],
  "days": [
-  [
-   {
-    "c": 2,
-    "day": 29,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 30,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 1,
-    "today": false
-   },
-   {
-    "c": 3,
-    "day": 2,
-    "today": false
-   },
-   {
-    "c": 2,
-    "day": 3,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 4,
-    "today": false
-   },
-   {
-    "c": 1,
-    "day": 5,
-    "today": false
-   }
-  ],
   [
    {
     "c": 4,
@@ -143,13 +106,26 @@
    {
     "c": 0,
     "day": 19,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 20,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
-  "current": 4,
-  "longest": 18
+  "current": 0,
+  "longest": 14
  },
  "pins": [
   {
@@ -189,8 +165,8 @@
    "topics": []
   },
   {
-   "name": "portofolio-3-nuxtjs",
-   "url": "https://github.com/ikhwan-satrio/portofolio-3-nuxtjs",
+   "name": "portofolio-1",
+   "url": "https://github.com/ikhwan-satrio/portofolio-1",
    "text": "my main portofolio",
    "fork": false,
    "stars": 0,
@@ -605,8 +581,8 @@
    "topics": []
   },
   {
-   "name": "portofolio-3-nuxtjs",
-   "url": "https://github.com/ikhwan-satrio/portofolio-3-nuxtjs",
+   "name": "portofolio-1",
+   "url": "https://github.com/ikhwan-satrio/portofolio-1",
    "text": "my main portofolio",
    "fork": false,
    "stars": 0,
