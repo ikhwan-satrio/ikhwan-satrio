@@ -1,17 +1,17 @@
 {
- "key": "7be19b98",
- "stars": 16,
- "contributions": 614,
- "repos": 74,
+ "key": "b0a5828a",
+ "stars": 17,
+ "contributions": 616,
+ "repos": 75,
  "followers": 4,
  "languages": [
   [
    "TypeScript",
-   1415496
+   1418727
   ],
   [
    "Svelte",
-   1182779
+   1201804
   ],
   [
    "Vue",
@@ -31,7 +31,7 @@
   ],
   [
    "CSS",
-   142590
+   147729
   ]
  ],
  "days": [
@@ -126,7 +126,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 2,
     "day": 23,
     "today": true
    },
@@ -136,7 +136,7 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 14
  },
  "pins": [
@@ -201,7 +201,7 @@
    "url": "https://github.com/ikhwan-satrio/dotfiles",
    "text": "Personal NixOS flake configuration for multiple hosts, including Hyprland, home-manager, and a CachyOS kernel setup.",
    "fork": false,
-   "stars": 10,
+   "stars": 11,
    "language": "Nix",
    "topics": []
   },
@@ -239,6 +239,15 @@
    "fork": false,
    "stars": 1,
    "language": null,
+   "topics": []
+  },
+  {
+   "name": "portofolio-2",
+   "url": "https://github.com/ikhwan-satrio/portofolio-2",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Svelte",
    "topics": []
   },
   {
