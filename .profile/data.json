@@ -1,13 +1,13 @@
 {
- "key": "4236840e",
+ "key": "9717866c",
  "stars": 17,
- "contributions": 622,
+ "contributions": 631,
  "repos": 75,
  "followers": 4,
  "languages": [
   [
    "TypeScript",
-   1433630
+   1431146
   ],
   [
    "Svelte",
@@ -23,7 +23,7 @@
   ],
   [
    "Go",
-   252563
+   246699
   ],
   [
    "Lua",
@@ -31,7 +31,7 @@
   ],
   [
    "CSS",
-   148962
+   148410
   ]
  ],
  "days": [
@@ -94,7 +94,7 @@
     "today": false
    },
    {
-    "c": 2,
+    "c": 5,
     "day": 24,
     "today": false
    },
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 0,
+    "c": 6,
     "day": 27,
     "today": true
    },
@@ -124,7 +124,7 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 14
  },
  "pins": [
@@ -158,7 +158,7 @@
   {
    "name": "backend-go",
    "url": "https://github.com/ikhwan-satrio/backend-go",
-   "text": "Go backend starter with chi, GORM/Postgres, GitHub OAuth, and session auth. Includes an Inertia.js + React frontend built with Vite.",
+   "text": "go backend for myuanggwe app and for starter",
    "fork": false,
    "stars": 0,
    "language": "Go",
@@ -259,7 +259,7 @@
   {
    "name": "backend-go",
    "url": "https://github.com/ikhwan-satrio/backend-go",
-   "text": "Go backend starter with chi, GORM/Postgres, GitHub OAuth, and session auth. Includes an Inertia.js + React frontend built with Vite.",
+   "text": "go backend for myuanggwe app and for starter",
    "fork": false,
    "stars": 0,
    "language": "Go",
