@@ -1,13 +1,13 @@
 {
- "key": "33790370",
+ "key": "cb33e925",
  "stars": 17,
- "contributions": 635,
+ "contributions": 605,
  "repos": 75,
  "followers": 4,
  "languages": [
   [
    "TypeScript",
-   1431146
+   1431112
   ],
   [
    "Svelte",
@@ -15,7 +15,7 @@
   ],
   [
    "Vue",
-   759570
+   742663
   ],
   [
    "Rust",
@@ -31,7 +31,7 @@
   ],
   [
    "CSS",
-   148410
+   147527
   ]
  ],
  "days": [
@@ -113,9 +113,13 @@
    {
     "c": 10,
     "day": 27,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 28,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -124,7 +128,7 @@
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 3,
   "longest": 14
  },
  "pins": [
